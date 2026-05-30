@@ -1,0 +1,8 @@
+flask
+python-docx
+jinja2
+spacy          
+joblib
+scikit-learn>=1.5.1
+sentence-transformers>=2.5
+
